@@ -3,6 +3,11 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# YAAP Build Flags
+TARGET_BUILD_GAPPS := true
+TARGET_SUPPORTS_64_BIT_APPS := true
+TARGET_ENABLE_BLUR := true
+
 # Inherit some common YAAP stuff
 $(call inherit-product, vendor/yaap/config/common_full_phone.mk)
 
